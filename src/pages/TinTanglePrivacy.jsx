@@ -2,7 +2,7 @@ import { useEffect } from "react";
 
 const PAGE_TITLE = "TinTangle Privacy Policy | WinnyWeb";
 const PAGE_DESCRIPTION =
-  "Privacy policy for TinTangle (Tin Tangle) by Nabeel Shafique — how the Android and iOS puzzle game handles analytics, advertising, purchases and local progress.";
+  "Privacy policy for TinTangle (Tin Tangle) by Nabeel Shafique — how the Android and iOS puzzle game handles analytics, advertising and local progress.";
 const PAGE_CANONICAL = "https://winnyweb.com/tintangle/privacy";
 const DEFAULT_TITLE =
   "WinnyWeb — Web & Mobile Apps, Cloud, E‑Commerce | Pakistan & Worldwide";
@@ -38,7 +38,7 @@ export const TinTanglePrivacy = () => {
         <div className="container">
           <p className="legal-page-brand">TinTangle</p>
           <h1>Privacy Policy</h1>
-          <p className="legal-page-updated">Last updated: 16 October 2026</p>
+          <p className="legal-page-updated">Last updated: 24 October 2026</p>
         </div>
       </header>
 
@@ -69,9 +69,8 @@ export const TinTanglePrivacy = () => {
               <p>
                 The game does not request access to your contacts, camera,
                 microphone or precise device location. Internet access is used
-                for optional analytics, advertising, store purchases and related
-                services. Core puzzles remain playable when these services are
-                unavailable.
+                for optional analytics, advertising and related services. Core
+                puzzles remain playable when these services are unavailable.
               </p>
               <p>
                 Device or operating-system backups may retain app data according
@@ -91,8 +90,8 @@ export const TinTanglePrivacy = () => {
                 When enabled, we send events such as starting, completing or
                 failing a puzzle; puzzle number and mode; moves and hints used;
                 tutorial and daily-challenge activity; and applicable advertising
-                or purchase activity. Purchase analytics does not contain
-                receipts, purchase tokens or payment-card details.
+                activity. The launch build does not initiate store purchases or
+                send purchase activity.
               </p>
               <p>
                 Firebase may also process app-instance identifiers, device and
@@ -148,31 +147,34 @@ export const TinTanglePrivacy = () => {
                 Banner ads may appear in a dedicated area at the top of the Home,
                 Progress, Settings and puzzle screens after the first five
                 collection levels are cleared. They are separated from puzzle
-                controls. Interstitial ads are restricted to natural transitions
-                between completed puzzles. Core gameplay does not depend on ads
-                loading. The Remove Ads purchase disables banner and interstitial
-                advertising; it does not automatically change your separate
-                gameplay-analytics preference. Hints are free in the current
-                version.
+                controls. Interstitial ads are eligible only at the
+                completed-puzzle Next transition after every three eligible
+                puzzle completions within an app session; unavailable ads are
+                skipped. Core gameplay does not depend on ads loading. The
+                initial launch does not offer a Remove Ads purchase or
+                subscription. Any previously verified entitlement retained on
+                the device continues to suppress banner and interstitial ads.
+                Hints are free in the current version.
               </p>
             </section>
 
             <section>
               <h2>Purchases</h2>
               <p>
-                Android purchases are handled by Google Play; iOS purchases are
-                handled by Apple. Those platforms process your payment
-                information under their own terms and privacy policies. We do not
-                receive your full payment-card details.
+                The initial launch does not offer in-app purchases or
+                subscriptions. Its store purchase and restore interfaces are
+                disabled, and the app does not initialize its purchase adapter
+                to request products or transactions in this mode. Existing
+                locally cached entitlement information is retained without
+                adding new purchase data collection. Enabling a future purchase
+                offering requires an updated app release and updated disclosures.
               </p>
               <p>
-                The app processes product identifiers and platform transaction or
-                purchase-verification information to verify purchases,
-                acknowledge applicable transactions, restore purchases and
-                maintain entitlement. A local entitlement cache supports offline
-                access. Purchase verification involves communication with
-                platform services when needed. The app does not send receipts,
-                purchase tokens or transaction signatures to gameplay analytics.
+                Any transaction records already held by Apple or Google remain
+                subject to those platforms’ terms and privacy policies. We do
+                not receive your full payment-card details. We do not send
+                receipts, purchase tokens or transaction signatures to gameplay
+                analytics.
               </p>
             </section>
 
@@ -190,9 +192,9 @@ export const TinTanglePrivacy = () => {
               <h2>Providers and international processing</h2>
               <p>
                 Information is handled by the services described above to provide
-                analytics, advertising, consent management and purchases. These
-                providers may process information outside your country, subject
-                to their applicable terms and safeguards.
+                analytics, advertising and consent management. These providers
+                may process information outside your country, subject to their
+                applicable terms and safeguards.
               </p>
               <ul>
                 <li>
@@ -283,13 +285,13 @@ export const TinTanglePrivacy = () => {
               <p>
                 Where applicable, we rely on your consent for optional analytics
                 and advertising-related processing that requires consent. We
-                process purchase information to provide purchased features and
-                support messages to respond to your requests. We may also process
-                information to meet legal obligations or protect the security of
-                the app. Depending on applicable law, you may have rights to opt
-                out of certain advertising-related uses or sharing of personal
-                information. Use the available Advertising privacy controls or
-                contact us to exercise these rights.
+                process support messages to respond to your requests and retain
+                any previously cached entitlement information locally. We may
+                also process information to meet legal obligations or protect the
+                security of the app. Depending on applicable law, you may have
+                rights to opt out of certain advertising-related uses or sharing
+                of personal information. Use the available Advertising privacy
+                controls or contact us to exercise these rights.
               </p>
             </section>
 
